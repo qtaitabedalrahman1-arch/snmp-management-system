@@ -21,6 +21,8 @@ This repository corresponds to **Part 1 – SNMP** of a computer networks assign
 - Any Python packages imported by `assig2.py`
 
 ## Usage
-```bash
+## Security Note
+Misconfigured SNMP deployments—such as default or weak community strings (e.g., `public`/`private` in SNMPv1/v2c) or missing IP/ACL filtering on UDP port `161`—can allow unauthorized parties to query device telemetry or modify writable system objects using only the agent's IP address. Use this script strictly in authorized lab or assessment environments, and prefer SNMPv3 with authentication and encryption in production.
+
 python assig2.py
 
